@@ -1,0 +1,6 @@
+{
+  "name": "Твой СтройДом",
+  "description": "Интернет-гипермаркет строительных и отделочных материалов, сантехники и инструмента в Бишкеке и по всему Кыргызстану.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
